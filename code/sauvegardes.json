@@ -1,0 +1,21 @@
+{
+  "Sathyne": {
+    "meilleurs_temps": {
+      "8": 46
+    }
+  },
+  "Joueur": {
+    "meilleurs_temps": {
+      "8": 76
+    },
+    "statistiques": {
+      "parties_jouees": 1,
+      "victoires": 1,
+      "defaites": 0,
+      "serie_victoires_actuelle": 1,
+      "meilleure_serie": 1,
+      "indices_utilises_total": 0,
+      "erreurs_total": 3
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "Joueur": {
+    "statistics": {
+      "games_played": 1,
+      "wins": 0,
+      "losses": 1,
+      "current_win_streak": 0,
+      "best_streak": 0,
+      "total_hints_used": 0,
+      "total_errors": 5
+    }
+  }
+}
